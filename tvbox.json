@@ -1,0 +1,12 @@
+{
+  "name": "自建直播源",
+  "lives": [
+    {
+      "name": "直播源",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/deshicunxinzhi/iptv-live/main/live.m3u8",
+      "playerType": 1,
+      "ua": "okhttp/3.15"
+    }
+  ]
+}
