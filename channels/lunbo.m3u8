@@ -1,0 +1,99 @@
+#EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_CN.xml"
+#EXTINF:-1 group-title="轮播剧场",CHC动作电影
+http://113.26.251.182:8009/hls/83/index.m3u8
+#EXTINF:-1 group-title="轮播剧场",CHC动作电影
+http://www.zyxrmt.cn:8009/hls/83/index.m3u8
+#EXTINF:-1 group-title="轮播剧场",CHC家庭影院
+http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8
+#EXTINF:-1 group-title="轮播剧场",CHC家庭影院
+http://69.30.245.194:82/live/chcjt.m3u8?jsbt=1797377836&jsbk=e968b9a2b3a4731114b221d1fefbd8c9
+#EXTINF:-1 group-title="轮播剧场",CHC影迷电影
+http://173.208.187.18:82/live/chchd.m3u8?jsbt=1797378304&jsbk=15f9c2327be012045f8b140f31d97040
+#EXTINF:-1 group-title="轮播剧场",三国演义
+http://69.30.245.51:88/applive/vlsgyy.m3u8?u=103.151.172.95&t=1797378305&k=37af1c97c8f9478725ca35b28aa9372f&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",水浒传
+http://69.30.245.51:88/applive/vlshz.m3u8?u=103.151.172.95&t=1797377838&k=c09a98b13fd8629bdd35f42b6757c754&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",西游记
+http://69.30.245.51:88/applive/vlxyj.m3u8?u=103.151.172.95&t=1797377838&k=1d10ca81d5afacc947eaf4580ae60114&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",少年包青天
+http://204.12.234.154:88/applive/106.m3u8?u=121.56.29.199&t=1797378306&k=3ab2273b3f2fc89c2fa54b62a43e5c10&a=zjstream2
+#EXTINF:-1 group-title="轮播剧场",康熙王朝
+http://69.30.245.51:88/applive/lbkangxiwc.m3u8?u=103.151.172.95&t=1797378305&k=bf2cc1ef09f1770d82c1fd0c3c088345&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",雍正王朝
+http://69.30.245.51:88/applive/lbyongzhengwc.m3u8?u=103.151.172.95&t=1797378305&k=bee58b8520b6670571c3daeb9aec46fd&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",闯关东
+http://69.30.245.51:88/applive/lbchuangguandong.m3u8?u=103.151.172.95&t=1797377838&k=e1d2c40ff374a0184097795802ece3c1&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",武林外传
+http://69.30.226.42:82/live/lbwlwz.m3u8?jsbt=1797378305&jsbk=c477f766592ffc093afb3543fa8e3a14&from=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",爱情公寓
+http://69.30.245.51:88/applive/vlaqgy.m3u8?u=103.151.172.95&t=1797378305&k=c1480594c41a0749e693518ea5027db8&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",爱情公寓
+http://204.12.234.154:88/applive/105.m3u8?u=121.56.29.199&t=1797378306&k=45795f31814c2c0ffb490f9ed9151081&a=zjstream2
+#EXTINF:-1 group-title="轮播剧场",父母爱情
+http://69.30.245.51:88/applive/lbfumuaiqing.m3u8?u=103.151.172.95&t=1797378305&k=b557f553cb91a529397398a90ffbc9ea&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",刘德华电影
+http://69.30.245.51:88/applive/vlldh.m3u8?u=103.151.172.95&t=1797378305&k=ef4665db8728d52e05f309c55abc5773&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",刘德华电影
+http://204.12.234.154:88/applive/yss.m3u8?u=121.56.29.199&t=1797378305&k=96c403822fa0eacc669c67c575314257&a=zjstream2
+#EXTINF:-1 group-title="轮播剧场",周星驰电影
+http://192.187.123.50:81/live/vlzxc.m3u8?tm=1797378305&key=90cb9d3e0c137520d6c67a70fb544f9b
+#EXTINF:-1 group-title="轮播剧场",周星驰电影
+http://69.30.245.51:88/applive/vlzxc.m3u8?u=103.151.172.95&t=1797378305&k=578e307a21d35efcf27c453d4f0a8bee&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",成龙电影
+http://69.30.245.51:88/applive/vlcl.m3u8?u=103.151.172.95&t=1797378305&k=dcc359f9732def8bb03c52fd23883ddb&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",成龙电影
+http://107.150.42.114:82/live/lbcl.m3u8?jsbt=1797378305&jsbk=7522a52ccf77927ed8031c328ef35069&from=zbdq7
+#EXTINF:-1 group-title="轮播剧场",林正英电影
+http://69.30.245.51:88/applive/vllzy.m3u8?u=103.151.172.95&t=1797378305&k=26ba66600848f454f751041d3afcee75&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",林正英电影
+http://204.12.234.154:88/applive/byt.m3u8?u=121.56.29.199&t=1797378306&k=e7d32533d46d304c30b6dfb825bac8c1&a=tvzb0006
+#EXTINF:-1 group-title="轮播剧场",洪金宝电影
+http://192.187.123.50:81/live/vlhjb.m3u8?tm=1797378305&key=3640fe218fbda091de6ab805c90ec79e
+#EXTINF:-1 group-title="轮播剧场",洪金宝电影
+http://69.30.245.51:88/applive/vlhjb.m3u8?u=103.151.172.95&t=1797378305&k=83580117cc35b02dbe27802147445e47&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",喜剧影院
+http://192.187.123.50:81/live/vlxjyy.m3u8?tm=1797378305&key=751d2d8548e7781ddec8512919cfe080
+#EXTINF:-1 group-title="轮播剧场",喜剧影院
+http://69.30.245.51:88/applive/vlxjyy.m3u8?u=103.151.172.95&t=1797378305&k=ba91c4b4e2c614fe55ff83c40936d2de&a=cdnwh93
+#EXTINF:-1 group-title="轮播剧场",欢笑剧场
+http://192.151.159.122:82/live/hxjc.m3u8?jsbt=1797377819&jsbk=d41f35e07d078cb7e34ac71cdebca3b0
+#EXTINF:-1 group-title="轮播剧场",欢笑剧场
+http://69.30.245.226:88/applive/hxjc.m3u8?u=103.151.172.95&t=1797378312&k=9c55e55cbcdb7d58b5eab60e36a86b10&a=zbdq4
+#EXTINF:-1 group-title="轮播剧场",都市剧场
+https://tg1u6grzdqcjqgr4nhptofi3sn7dfptsg17dfqb4sa5bqcpz8rmudpa.100ycdn.com/satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8?wsSession=6726d641d5df995bd0fa07aa-179737781921017&wsIPSercert=fed4b131f7ffd2562c2ad437b5f7ddc2&wsBindIP=2&wsserid=1168253686927548750
+#EXTINF:-1 group-title="轮播剧场",都市剧场
+http://69.197.146.138:82/live/dsjc.m3u8?jsbt=1797377819&jsbk=62a9fa39bcdee0f886682a5f932b24b4
+#EXTINF:-1 group-title="轮播剧场",武抟世界
+https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=abefaa534d498a3458c45f70948d668c&wsTime=1797392706
+#EXTINF:-1 group-title="轮播剧场",上虞文化影院
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 group-title="轮播剧场",句容影院
+http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd
+#EXTINF:-1 group-title="轮播剧场",浙江教科影院
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8?zzhed
+#EXTINF:-1 group-title="轮播剧场",苏州电影娱乐
+http://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+#EXTINF:-1 group-title="轮播剧场",苏州电影娱乐
+https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+#EXTINF:-1 group-title="轮播剧场",深圳电视剧频道
+http://183.11.239.36:808/hls/141/index.m3u8
+#EXTINF:-1 group-title="轮播剧场",湖南电影
+http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="轮播剧场",湖南电影
+http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="轮播剧场",湖南电视剧
+http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="轮播剧场",湖南电视剧
+http://192.187.115.106:82/live/hndsja.m3u8?jsbt=1797378314&jsbk=bbf8ae97eab65faf77eedf261c063aac&from=cdnwh90
+#EXTINF:-1 group-title="轮播剧场",福建电视剧
+http://107.150.60.122:88/applive/fjds.m3u8?u=103.151.172.95&t=1797378331&k=f2fb145765953b3484bc56a61680a6e8&a=zbdq4
+#EXTINF:-1 group-title="轮播剧场",经典电影
+http://120.198.84.146:9901/tsfile/live/1016_1.m3u8
+#EXTINF:-1 group-title="轮播剧场",经典电影
+http://4gtv.cnlive.club/channel/n2eb7240a/index.m3u8?q=1782639885837
+#EXTINF:-1 group-title="轮播剧场",陕西西部电影
+http://69.197.146.146:82/live/sntv8.m3u8?jsbt=1797378328&jsbk=26262de9b683c86ef105e859a3aa98e1
+#EXTINF:-1 group-title="轮播剧场",韩国电影1 720P
+https://stream-us-east-1.getpublica.com/cl/261215dcgt37uf41rs739ih6m0/1280x720_2230800_0_f.m3u8?i=586_595
+#EXTINF:-1 group-title="轮播剧场",韩国电影2 720P
+https://stream-us-east-1.getpublica.com/cl/261215dcgt37tukpgs73aibp50/1280x720_1900800_0_f.m3u8?i=586_743
